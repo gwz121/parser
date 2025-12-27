@@ -1,0 +1,14 @@
+# 排除tmpfile
+tmpfile
+
+# 排除编译产物（Makefile生成）
+parser
+*.o
+
+# 排除GDB调试文件
+core
+*.gdb
+
+# 排除临时文件
+*.tmp
+*.log
